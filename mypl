@@ -111,7 +111,7 @@ http://tv.cloudcdn.me/live.ts?channelId=93779&uid=19260&deviceSn=2E1D291CE6D27&d
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.sg" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature TV
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=19260&deviceSn=2E1D291CE6D27&deviceMac=00:1A:79:00:02:27
 
-#EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax HD.sg" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
+#EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.sg" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
 http://tv.cloudcdn.me/live.ts?channelId=93756&uid=19260&deviceSn=2E1D291CE6D27&deviceMac=00:1A:79:00:02:27
 
 #EXTINF:-1 tvg-id="tvN.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_tvN.svg/500px-Logo_tvN.svg.png" group-title="MOVIES", tvN
