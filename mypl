@@ -100,19 +100,29 @@ https://d84q7nw4qf3j3.cloudfront.net/out/v1/27163af9499b4bcca2da96677b158efe/ind
 https://d2tjypxxy769fn.cloudfront.net/out/v1/3fe6d9eb97ed455c942eb8d3d1c2c2e8/index.mpd
 --------------------------------------------------------------------------------------------------------------------
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBO.sg" tvg-logo="https://images.open-epg.com/30539.png",HBO
-http://tv.cloudcdn.me/live.ts?channelId=132161&uid=19260&deviceSn=2E1D291CE6D27&deviceMac=00:1A:79:00:02:27
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=dash
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBOHits.sg" tvg-logo="https://images.open-epg.com/30537.png", HBO Hits
-http://tv.cloudcdn.me/live.ts?channelId=132160&uid=19260&deviceSn=2E1D291CE6D27&deviceMac=00:1A:79:00:02:27
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=dash
 
 #EXTINF:-1 tvg-id="HBOFamily.sg" tvg-logo="https://images.open-epg.com/30536.png" group-title="MOVIES", HBO Family
-http://tv.cloudcdn.me/live.ts?channelId=93779&uid=19260&deviceSn=2E1D291CE6D27&deviceMac=00:1A:79:00:02:27
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=dash
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.sg" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature TV
-http://tv.cloudcdn.me/live.ts?channelId=93744&uid=19260&deviceSn=2E1D291CE6D27&deviceMac=00:1A:79:00:02:27
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=dash
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.sg" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
-http://tv.cloudcdn.me/live.ts?channelId=93756&uid=19260&deviceSn=2E1D291CE6D27&deviceMac=00:1A:79:00:02:27
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=drm
+https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=dash
 
 #EXTINF:-1 tvg-id="tvN.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_tvN.svg/500px-Logo_tvN.svg.png" group-title="MOVIES", tvN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -214,35 +224,35 @@ http://mag.tiger-ott.net/play/live.php?mac=00:1A:79:08:53:B8&stream=1172120&exte
 #EXTINF:-1 tvg-id="NatGeoWild.uk" group-title="KNOWLEDGE" tvg-logo="https://www.natgeotv.com/App_Resources2/Themes/2012/Images/Main/natgeowild.png",National Geographic Wild UK
 http://mag.tiger-ott.net/play/live.php?mac=00:1A:79:08:53:B8&stream=1172121&extension=m3u8
 
-#EXTINF:-1 tvg-id="Discovery.Channel.id" tvg-logo="https://images.open-epg.com/28123.png" group-title="KNOWLEDGE",DISCOVERY CHANNEL 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://maxstreamtv.memektv.my.id/drm?id=0_efpv3846&exp=1793708671&sign=c12a324b14ebae529ef1028eb55f6048fd27be958517f54798cb6a5547180482
-https://maxstreamtv.memektv.my.id/stream/0_efpv3846.mpd?exp=1793708671&sign=c12a324b14ebae529ef1028eb55f6048fd27be958517f54798cb6a5547180482
+#EXTINF:-1 tvg-id="DiscoveryAsia.id" tvg-logo="https://images.open-epg.com/36879.png" group-title="KNOWLEDGE",Discovery Asia
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=934907b134be3963a6263a453846924c:788e2835fb98568aed2f47bbdc091515
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dscasia.smil/manifest.mpd
 
 #EXTINF:-1 tvg-id="Crime.Investigation.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_207.jpg" group-title="KNOWLEDGE",Crime Investigation 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/crimeinvest/index.m3u8
+https://dsgtq5sngxkde.cloudfront.net/crimeinvest/index.m3u8
 
 #EXTINF:-1 tvg-id="History.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_206.png" group-title="KNOWLEDGE",History
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/history/index.m3u8
+https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8
 
 #EXTINF:-1 tvg-id="CNA.id" tvg-logo="https://i.imgur.com/bsQCS1j.png" group-title="KNOWLEDGE",CNA
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4ee336861eed4840a555788dc54aea6e:f1f53644d4941d4ed31b4bb2478f8cf4
 https://tglmp03.akamaized.net/out/v1/43856347987b4da3890360b0d18b5dc5/manifest.mpd
 ------------------------------------------------------------------------------------------------------------------
-#EXTINF:-1 tvg-id="Hub Premier 1.sg" tvg-logo="https://i.imgur.com/WSXKQNT.png" group-title="LIGA INGGRIS", HUB PREMIER 1
+#EXTINF:-1 tvg-id="HubPremier1.sg" tvg-logo="https://i.imgur.com/WSXKQNT.png" group-title="LIGA INGGRIS", HUB PREMIER 1
 http://main.light-ott.net/play/live.php?mac=00:1A:79:C0:DA:E5&stream=1314077&extension=m3u8
 
 #EXTINF:-1 tvg-id="Arenasport1.hr" group-title="LIGA INGGRIS" tvg-logo="https://www.tvarenasport.com/files/img/icons/chanel-01.png",ARENASPORT 1
 https://raw.githubusercontent.com/B-inal-123/ligabola-s/refs/heads/inal-22/eepl7.m3u8
 
-#EXTINF:-1 tvg-id="Arena Premium 1.rs" tvg-logo="http://smartillusion.feniks.team:25002/images/sport/arenapremium1.png" group-title="LIGA INGGRIS",Arena Premium 1
+#EXTINF:-1 tvg-id="ArenaPREMIUM1.rs" tvg-logo="http://smartillusion.feniks.team:25002/images/sport/arenapremium1.png" group-title="LIGA INGGRIS",Arena Premium 1
 https://raw.githubusercontent.com/B-inal-123/s-eropa/refs/heads/inal-22/ArenaPremiumRS1.m3u8
 
 #EXTINF:-1 tvg-id="fuboSportsNetwork.ca" tvg-logo="https://images.open-epg.com/18431264.png" group-title="LIGA INGGRIS", FUBO SPORTS 1
@@ -270,10 +280,10 @@ https://raw.githubusercontent.com/B-inal-123/ligabola-s/refs/heads/inal-22/eepl1
 #EXTINF:-1: tvg-id="DAZN2.pt" tvg-name="DAZN 2" tvg-logo="https://images.open-epg.com/25599086.png" group-title="LIGA INGGRIS", DAZN 2
 http://mag.tiger-ott.net/play/live.php?mac=00:1A:79:08:53:B8&stream=959379&extension=m3u8
 
-#EXTINF:-1 tvg-id="Astro Grandstand.my" tvg-logo="https://i.imgur.com/rqvP4nh.png" group-title="LIGA INGGRIS", ASTRO GRANDSTAND
+#EXTINF:-1 tvg-id="AstroGrandstand.my" tvg-logo="https://i.imgur.com/rqvP4nh.png" group-title="LIGA INGGRIS", ASTRO GRANDSTAND
 http://tv.cloudcdn.me/live.ts?channelId=93741&uid=18357&deviceMac=00:1A:79:83:61:37
 
-#EXTINF:-1 tvg-id="Astro Premier League 2.my" group-title="LIGA INGGRIS" tvg-logo="https://images.open-epg.com/11630117.png", ASTRO PREMIER LEAGUE 2
+#EXTINF:-1 tvg-id="AstroPremierLeague2.my" group-title="LIGA INGGRIS" tvg-logo="https://images.open-epg.com/11630117.png", ASTRO PREMIER LEAGUE 2
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=18357&deviceMac=00:1A:79:83:61:37
 
 #EXTINF:-1 tvg-id="fuboSportsNetwork2.ca" tvg-logo="https://images.open-epg.com/18431266.png" group-title="LIGA INGGRIS", FUBO SPORTS 2
@@ -315,13 +325,13 @@ http://main.light-ott.net/play/live.php?mac=00:1A:79:C0:DA:E5&stream=1314088&ext
 #KODIPROP:inputstream.adaptive.license_key=https://dusk.biz.id/rpl/drm.php?id=122
 https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
 
-#EXTINF:-1 tvg-id="Astro Football.my" group-title="SERIE A" tvg-logo="https://images.open-epg.com/11630113.png" ,ASTRO FOOTBALL
+#EXTINF:-1 tvg-id="AstroFootball.my" group-title="SERIE A" tvg-logo="https://images.open-epg.com/11630113.png" ,ASTRO FOOTBALL
 http://tv.cloudcdn.me/live.ts?channelId=93742&uid=18357&deviceMac=00:1A:79:83:61:37
 
 #EXTINF:-1:-1 tvg-id="DAZN1.pt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Tv-channel-%E2%94%82-dazn-1.png" group-title="LA LIGA",DAZN 1
 http://mag.tiger-ott.net/play/live.php?mac=00:1A:79:08:53:B8&stream=959374&extension=m3u8
 
-#EXTINF:-1 tvg-id="Arena Premium 3.rs" tvg-name="RS: Arena Premium 3" tvg-logo="https://i.imgur.com/HNqMZVR.png" group-title="SERIE A", ARENA PREMIUM 3
+#EXTINF:-1 tvg-id="ArenaPREMIUM3.rs" tvg-name="RS: Arena Premium 3" tvg-logo="https://i.imgur.com/HNqMZVR.png" group-title="SERIE A", ARENA PREMIUM 3
 https://raw.githubusercontent.com/B-inal-123/s-eropa/refs/heads/inal-22/ArenaPremiumRS3.m3u8
 
 #EXTINF:-1 tvg-id="Eleven.Sports.1" tvg-uid="bae18b2e5e19a33918fde9bf988dfca4" data-source="Macportal3" group-title="SERIE A" tvg-logo="https://images.open-epg.com/21298328.png", ELEVEN SPORTS 1
@@ -392,13 +402,13 @@ http://line.tvdsz.cc/play/live.php?mac=00:1A:79:a7:dd:f5&stream=548069&extension
 http://line.tvdsz.cc/play/live.php?mac=00:1A:79:a7:dd:f5&stream=548063&extension=m3u8
 -----------------------------------------------SPORTS-----------------------------------
 
-#EXTINF:-1 tvg-id="Hub Premier 2.sg" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/08/Hub-Premier-2.png" group-title="SPORTS",Hub Premier 2 FHD
+#EXTINF:-1 tvg-id="HubPremier2.sg" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/08/Hub-Premier-2.png" group-title="SPORTS",Hub Premier 2 FHD
 http://main.light-ott.net/play/live.php?mac=00:1A:79:C0:DA:E5&stream=1314078&extension=m3u8
 
-#EXTINF:-1 tvg-id="Hub Premier 3.sg" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/08/Hub-Premier-3.png" group-title="SPORTS",Hub Premier 3 FHD
+#EXTINF:-1 tvg-id="HubPremier3.sg" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/08/Hub-Premier-3.png" group-title="SPORTS",Hub Premier 3 FHD
 http://main.light-ott.net/play/live.php?mac=00:1A:79:C0:DA:E5&stream=1314080&extension=m3u8
 
-#EXTINF:-1 tvg-id="Hub Premier 4.sg" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/08/Hub-Premier-4.png" group-title="SPORTS",Hub Premier 4 FHD
+#EXTINF:-1 tvg-id="HubPremier4.sg" tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/08/Hub-Premier-4.png" group-title="SPORTS",Hub Premier 4 FHD
 http://main.light-ott.net/play/live.php?mac=00:1A:79:C0:DA:E5&stream=1314081&extension=m3u8
 
 #EXTINF:-1 tvg-logo="https://b1gchlogos.xyz/wp-content/uploads/2023/08/Hub-Premier-5.png" group-title="SPORTS",Hub Premier 5 FHD
