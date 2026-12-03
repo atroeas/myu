@@ -99,27 +99,27 @@ https://d84q7nw4qf3j3.cloudfront.net/out/v1/27163af9499b4bcca2da96677b158efe/ind
 #KODIPROP:inputstream.adaptive.license_key=https://dusk.biz.id/rpl/drm.php?id=64
 https://d2tjypxxy769fn.cloudfront.net/out/v1/3fe6d9eb97ed455c942eb8d3d1c2c2e8/index.mpd
 --------------------------------------------------------------------------------------------------------------------
-#EXTINF:-1 group-title="MOVIES" tvg-id="HBO.sg" tvg-logo="https://images.open-epg.com/30539.png",HBO
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBO.id" tvg-logo="https://images.open-epg.com/30539.png",HBO
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=drm
 https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=dash
 
-#EXTINF:-1 group-title="MOVIES" tvg-id="HBOHits.sg" tvg-logo="https://images.open-epg.com/30537.png", HBO Hits
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBOHits.id" tvg-logo="https://images.open-epg.com/30537.png", HBO Hits
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=drm
 https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=dash
 
-#EXTINF:-1 tvg-id="HBOFamily.sg" tvg-logo="https://images.open-epg.com/30536.png" group-title="MOVIES", HBO Family
+#EXTINF:-1 tvg-id="HBOFamily.id" tvg-logo="https://images.open-epg.com/30536.png" group-title="MOVIES", HBO Family
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=drm
 https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=dash
 
-#EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.sg" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature TV
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.id" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature TV
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=drm
 https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=dash
 
-#EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.sg" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
+#EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.id" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=drm
 https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=dash
