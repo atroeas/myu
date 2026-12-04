@@ -178,7 +178,7 @@ https://dsgtq5sngxkde.cloudfront.net/hitsnow/index.m3u8
 http://aflaxtv.xyz:8080/F33848/cbd9779b/157594
 
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#EXTINF:-1 tvg-id="Mr. Bean.fi" tvg-logo="https://images.open-epg.com/26333416.png" tvg-id="itzplay.id" group-title="MOVIES",Mr.Bean Classic
+#EXTINF:-1 tvg-id="MrBean.se" tvg-logo="https://images.open-epg.com/26333416.png" tvg-id="itzplay.id" group-title="MOVIES",Mr.Bean Classic
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8 
 
 #KODIPROP:inputstream=inputstream.adaptive
