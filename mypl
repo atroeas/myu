@@ -164,7 +164,7 @@ https://dsgtq5sngxkde.cloudfront.net/rockaction/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/galaxy/index.m3u8
 
-#EXTINF:-1 tvg-id="GalaxyPremium.id" tvg-logo="https://images.open-epg.com/30532.png" group-title="MOVIES",Galaxy Premium#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64), Galaxy Premium
+#EXTINF:-1 tvg-id="GalaxyPremium.id@SD" tvg-logo="https://images.open-epg.com/30532.png" group-title="MOVIES",Galaxy Premium#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64), Galaxy Premium
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/galaxyprem/index.m3u8
