@@ -427,7 +427,7 @@ http://main.light-ott.net/play/live.php?mac=00:1A:79:C0:DA:E5&stream=1314082&ext
 #EXTINF:-1 tvg-id="MUTV.uk" tvg-logo="https://images.open-epg.com/19115.png" group-title="SPORTS",MUTV
 http://line.tvdsz.cc/play/live.php?mac=00:1A:79:a7:dd:f5&stream=1312814&extension=m3u8
 
-#EXTINF:-1 tvg-id="FIFA+.us" tvg-logo="https://images.open-epg.com/4079983.png" group-title="SPORTS",FIFA+
+#EXTINF:-1 tvg-id="FIFA+.sg" tvg-logo="https://images.open-epg.com/4079983.png" group-title="SPORTS",FIFA+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0
 #EXTVLCOPT:http-referrer=https://vecloud.eu/
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
