@@ -188,7 +188,7 @@ https://dsgtq5sngxkde.cloudfront.net/hitsnow/index.m3u8
 http://aflaxtv.xyz:8080/F33848/cbd9779b/157594
 
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#EXTINF:-1 tvg-id="MrBean.se" tvg-logo="https://images.open-epg.com/26333416.png" tvg-id="itzplay.id" group-title="MOVIES",Mr.Bean Classic
+#EXTINF:-1 tvg-id="Mr. Bean.se" tvg-logo="https://images.open-epg.com/26333416.png" group-title="MOVIES",Mr.Bean Classic
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8 
 
 #KODIPROP:inputstream=inputstream.adaptive
@@ -234,7 +234,7 @@ http://mag.tiger-ott.net/play/live.php?mac=00:1A:79:08:53:B8&stream=1172120&exte
 #EXTINF:-1 tvg-id="NatGeoWild.uk" group-title="KNOWLEDGE" tvg-logo="https://www.natgeotv.com/App_Resources2/Themes/2012/Images/Main/natgeowild.png",National Geographic Wild UK
 http://mag.tiger-ott.net/play/live.php?mac=00:1A:79:08:53:B8&stream=1172121&extension=m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryAsia.id" tvg-logo="https://images.open-epg.com/36879.png" group-title="KNOWLEDGE",Discovery Asia
+#EXTINF:-1 tvg-id="DiscoveryAsia.sg@SD" tvg-logo="https://images.open-epg.com/36879.png" group-title="KNOWLEDGE", Discovery Asia
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -251,7 +251,7 @@ https://dsgtq5sngxkde.cloudfront.net/crimeinvest/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8
 
-#EXTINF:-1 tvg-id="CNA.id" tvg-logo="https://i.imgur.com/bsQCS1j.png" group-title="KNOWLEDGE",CNA
+#EXTINF:-1 tvg-id="CNA.sg" tvg-logo="https://i.imgur.com/bsQCS1j.png" group-title="KNOWLEDGE", CNA
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4ee336861eed4840a555788dc54aea6e:f1f53644d4941d4ed31b4bb2478f8cf4
 https://tglmp03.akamaized.net/out/v1/43856347987b4da3890360b0d18b5dc5/manifest.mpd
@@ -284,7 +284,7 @@ http://main.light-ott.net/play/live.php?mac=00:1a:79:b4:6b:ad&stream=394557&exte
 #EXTINF:-1 tvg-id="SkySportsMainEvent.uk" tvg-logo="https://i.imgur.com/gBtWXwY.png" group-title="LIGA INGGRIS", Sky Sports Main Event
 http://ysift55.xyz:80/live/WJ74AC4SRKQQYR7/pahruAQRs8/1281430.m3u8
 
-#EXTINF:-1 tvg-id="USA Network - Pacific (125).us" tvg-uid="4c9c6d3f6911b610a7633949c94e14de" data-source="dami2" tvg-logo="https://images.open-epg.com/9411980.png" group-title="LIGA INGGRIS", USA NETWORK
+#EXTINF:-1 tvg-id="USA Network HD - Pacific.us" tvg-uid="4c9c6d3f6911b610a7633949c94e14de" data-source="dami2" tvg-logo="https://images.open-epg.com/9411980.png" group-title="LIGA INGGRIS", USA NETWORK
 https://raw.githubusercontent.com/B-inal-123/ligabola-s/refs/heads/inal-22/eepl11.m3u8
 
 #EXTINF:-1: tvg-id="DAZN2.pt" tvg-name="DAZN 2" tvg-logo="https://images.open-epg.com/25599086.png" group-title="LIGA INGGRIS", DAZN 2
@@ -296,7 +296,7 @@ http://tv.cloudcdn.me/live.ts?channelId=93741&uid=18357&deviceMac=00:1A:79:83:61
 #EXTINF:-1 tvg-id="AstroPremierLeague2.my" group-title="LIGA INGGRIS" tvg-logo="https://images.open-epg.com/11630117.png", ASTRO PREMIER LEAGUE 2
 http://tv.cloudcdn.me/live.ts?channelId=93740&uid=18357&deviceMac=00:1A:79:83:61:37
 
-#EXTINF:-1 tvg-id="fuboSportsNetwork2.ca" tvg-logo="https://images.open-epg.com/18431266.png" group-title="LIGA INGGRIS", FUBO SPORTS 2
+#EXTINF:-1 tvg-id="fubo Sports Network 2.us" tvg-logo="https://images.open-epg.com/18431266.png" group-title="LIGA INGGRIS", FUBO SPORTS 2
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uiffe4jhf0/out/v1/3534efafca8c4815adbb4d2e9a1fe003/cenc.mpd
@@ -427,7 +427,7 @@ http://main.light-ott.net/play/live.php?mac=00:1A:79:C0:DA:E5&stream=1314082&ext
 #EXTINF:-1 tvg-id="MUTV.uk" tvg-logo="https://images.open-epg.com/19115.png" group-title="SPORTS",MUTV
 http://line.tvdsz.cc/play/live.php?mac=00:1A:79:a7:dd:f5&stream=1312814&extension=m3u8
 
-#EXTINF:-1 tvg-id="FIFA+.fi" tvg-logo="https://images.open-epg.com/4079983.png" group-title="SPORTS",FIFA+
+#EXTINF:-1 tvg-id="FIFA+.us" tvg-logo="https://images.open-epg.com/4079983.png" group-title="SPORTS",FIFA+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0
 #EXTVLCOPT:http-referrer=https://vecloud.eu/
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
