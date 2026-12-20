@@ -108,7 +108,7 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/3fe6d9eb97ed455c942eb8d3d1c2c2e8/in
 #https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=dash
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBO.sg" tvg-logo="https://images.open-epg.com/30539.png",HBO
-https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HboID.m3u8
+http://tv.cloudcdn.me/live.ts?channelId=132161&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBOHits.sg" tvg-logo="https://images.open-epg.com/30537.png", HBO Hits
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -116,7 +116,7 @@ https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HboID.m3
 #https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=dash
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBOHits.sg" tvg-logo="https://images.open-epg.com/30537.png", HBO Hits
-https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbohitsID.m3u8
+http://tv.cloudcdn.me/live.ts?channelId=132160&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
 #EXTINF:-1 tvg-id="HBOFamily.sg" tvg-logo="https://images.open-epg.com/30536.png" group-title="MOVIES", HBO Family
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -124,7 +124,7 @@ https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbohitsI
 #https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=dash
 
 #EXTINF:-1 tvg-id="HBOFamily.sg" tvg-logo="https://images.open-epg.com/30536.png" group-title="MOVIES", HBO Family
-https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbofamilyID.m3u8
+http://tv.cloudcdn.me/live.ts?channelId=93779&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.sg" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -132,7 +132,7 @@ https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/Hbofamil
 #https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=dash
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.sg" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature TV
-https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbosignatureID.m3u8
+http://tv.cloudcdn.me/live.ts?channelId=93744&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.sg" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -140,7 +140,7 @@ https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/Hbosigna
 #https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=dash
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.sg" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
-https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbocinemaxID.m3u8
+http://tv.cloudcdn.me/live.ts?channelId=93756&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
 #EXTINF:-1 tvg-id="tvN.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_tvN.svg/500px-Logo_tvN.svg.png" group-title="MOVIES", tvN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -230,11 +230,7 @@ https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd
 ---------------------------------------------------KNOWLEDGE-----------------
 
 #EXTINF:-1 tvg-id="Animal.Planet.id" tvg-logo="https://i.imgur.com/DtTo9HY.png" group-title="KNOWLEDGE",Animal Planet
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://maxstreamtv.memektv.my.id/drm?id=0_oyquzepi&exp=1793515669&sign=8bd7c8451f12bf2d7a963a2c471bf1fc1c0cbd06d4e6941a028561430db5aa58
-https://maxstreamtv.memektv.my.id/stream/0_oyquzepi.mpd?exp=1793515669&sign=8bd7c8451f12bf2d7a963a2c471bf1fc1c0cbd06d4e6941a028561430db5aa58
+http://tv.cloudcdn.me/live.ts?channelId=132146&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
 #EXTINF:-1 tvg-id="NationalGeographic.uk" group-title="KNOWLEDGE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/500px-Natgeologo.svg.png",National Geographic UK
 http://mag.tiger-ott.net/play/live.php?mac=00:1A:79:08:53:B8&stream=1172120&extension=m3u8
