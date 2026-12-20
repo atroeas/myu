@@ -34,9 +34,8 @@ https://rplus.inisemar.my.id/rcti.m3u8
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Trans7.id@SD" tvg-logo="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXFvbG5nY2N2NXc2OWQ4aWYzN2llaGF6N3U2bjFld2Uya2F5NGNoNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/x49CPf2UCcNDncbqVY/giphy.gif" group-title="INDONESIA",Trans 7
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_a7dno7wk&type=drm
-https://qtv.my.id/itv/manifest.mpd?id=0_a7dno7wk&type=dash
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8h
 
 #EXTINF:-1 tvg-id="tvOne.id@SD" tvg-logo="https://i.ibb.co.com/nLH6pHr/tvone.png" group-title="INDONESIA",tvOne
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -106,28 +105,42 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/3fe6d9eb97ed455c942eb8d3d1c2c2e8/in
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBO.sg" tvg-logo="https://images.open-epg.com/30539.png",HBO
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=drm
-https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=dash
+#https://qtv.my.id/itv/manifest.mpd?id=0_xgdr0qbd&type=dash
 
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBO.sg" tvg-logo="https://images.open-epg.com/30539.png",HBO
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HboID.m3u8
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="HBOHits.sg" tvg-logo="https://images.open-epg.com/30537.png", HBO Hits
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=drm
-https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=dash
+#https://qtv.my.id/itv/manifest.mpd?id=0_k7eh4erk&type=dash
+
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBOHits.sg" tvg-logo="https://images.open-epg.com/30537.png", HBO Hits
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbohitsID.m3u8
 
 #EXTINF:-1 tvg-id="HBOFamily.sg" tvg-logo="https://images.open-epg.com/30536.png" group-title="MOVIES", HBO Family
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=drm
-https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=dash
+#https://qtv.my.id/itv/manifest.mpd?id=0_qqui53si&type=dash
 
-#EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.sg" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature TV
+#EXTINF:-1 tvg-id="HBOFamily.sg" tvg-logo="https://images.open-epg.com/30536.png" group-title="MOVIES", HBO Family
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbofamilyID.m3u8
+
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.sg" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=drm
-https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=dash
+#https://qtv.my.id/itv/manifest.mpd?id=0_s6bo567h&type=dash
+
+#EXTINF:-1 group-title="MOVIES" tvg-id="HBOSignature.sg" tvg-logo="https://images.open-epg.com/30538.png",HBO Signature TV
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbosignatureID.m3u8
 
 #EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.sg" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=drm
-https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=dash
+#https://qtv.my.id/itv/manifest.mpd?id=0_7vx2webw&type=dash
+
+#EXTINF:-1 group-title="MOVIES" tvg-id="Cinemax.sg" tvg-logo="https://images.open-epg.com/30530.png",Cinemax
+https://raw.githubusercontent.com/B-inal-123/arabasta-s/refs/heads/main/HbocinemaxID.m3u8
 
 #EXTINF:-1 tvg-id="tvN.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Logo_tvN.svg/500px-Logo_tvN.svg.png" group-title="MOVIES", tvN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
